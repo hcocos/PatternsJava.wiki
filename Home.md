@@ -1,6 +1,6 @@
-### Sample Code for Design Patterns implemented in Java
+# Sample Code for Design Patterns implemented in Java
 
-# Table of Contents
+### Table of Contents
 1. Abstract Factory
 2. Command 
 3. Composite
