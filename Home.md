@@ -9,6 +9,6 @@
 6. Strategy
 7. Template
 
-Useful for the Lecture: **Pattern oriented Software Architectures**
-Master program: **High Integrity Systems** 
+<br>Useful for the Lecture: **Pattern oriented Software Architectures**</br>
+<br>Master program: **High Integrity Systems**</br>
 <br>**Frankfurt University of Applied Sciences**</br>
