@@ -11,5 +11,5 @@
 
 <br>Useful for the Lecture:</br> 
 <br>**Pattern oriented Software Architectures**</br>
-<br>Master program: **High Integrity Systems**</br>
+<br>**High Integrity Systems**</br>
 <br>**Frankfurt University of Applied Sciences**</br>
