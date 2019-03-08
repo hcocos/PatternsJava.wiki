@@ -1,0 +1,1 @@
+**Intent:** Define a family of algorithms, encapsulate them and make them interchangeable.
