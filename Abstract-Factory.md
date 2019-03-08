@@ -1,0 +1,1 @@
+**Intent:** Provide an interface for creating families of related or dependant objects without specifying their concrete classes.
