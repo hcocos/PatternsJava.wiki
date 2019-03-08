@@ -1,7 +1,7 @@
 # Sample Code for Design Patterns implemented in Java
 
 ## Table of Contents
-1. **Abstract Factory**
+1. [**Abstract Factory**](https://github.com/hcocos/PatternsJava/wiki/Abstract-Factory)
 2. **Adapter**
 3. **Command**
 4. **Composite**
