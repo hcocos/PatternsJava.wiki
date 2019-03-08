@@ -14,6 +14,6 @@
 **TODO**: _Some Information on each Pattern!_
 
 <br>Useful for the Lecture:</br> 
-<br>**Pattern oriented Software Architectures**</br>
+<br>**Pattern Oriented Software Architectures**</br>
 <br>**High Integrity Systems**</br>
 <br>**Frankfurt University of Applied Sciences**</br>
