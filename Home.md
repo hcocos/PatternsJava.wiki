@@ -3,7 +3,7 @@
 ## Table of Contents
 1.**Abstract Factory**
 2.**Adapter**
-3.**Command **
+3.**Command**
 4.**Composite**
 5.**Decorator**
 6.**Observer**
