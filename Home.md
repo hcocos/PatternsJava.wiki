@@ -2,12 +2,14 @@
 
 ### Table of Contents
 1. Abstract Factory
-2. Command 
-3. Composite
-4. Decorator
-5. Observer
-6. Strategy
-7. Template
+2. Adapter
+3. Command 
+4. Composite
+5. Decorator
+6. Observer
+7. Proxy
+8. Strategy
+9. Template
 
 **TODO**: _Some Information on each Pattern!_
 
