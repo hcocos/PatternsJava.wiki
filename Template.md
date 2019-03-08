@@ -1,0 +1,1 @@
+**Intent:** Define a skeleton of an algorithm in an operation, deffering some steps to client subclasses.
